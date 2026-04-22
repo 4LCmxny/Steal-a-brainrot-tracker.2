@@ -1,0 +1,159 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Steal a Brainrot Guide</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+    text-align: center;
+  }
+
+  header {
+    padding: 30px;
+    background: #111;
+    border-bottom: 2px solid #00ff99;
+  }
+
+  h1 {
+    margin: 0;
+    color: #00ff99;
+  }
+
+  .tabs {
+    display: flex;
+    justify-content: center;
+    background: #1a1a1a;
+  }
+
+  .tab {
+    padding: 15px 20px;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .tab:hover {
+    background: #00ff99;
+    color: black;
+  }
+
+  .active {
+    background: #00ff99;
+    color: black;
+  }
+
+  .section {
+    display: none;
+    padding: 25px;
+  }
+
+  .show {
+    display: block;
+  }
+
+  .card {
+    background: #222;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 700px;
+    border-radius: 12px;
+  }
+
+  ul {
+    text-align: left;
+    line-height: 1.7;
+    color: #ddd;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-top: 10px;
+    background: #00ff99;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🧠 Steal a Brainrot Guide</h1>
+  <p>Learn tips, tricks & pro strategies</p>
+</header>
+
+<!-- TABS -->
+<div class="tabs">
+  <div class="tab active" onclick="openTab('home', this)">Home</div>
+  <div class="tab" onclick="openTab('tips', this)">Tips</div>
+  <div class="tab" onclick="openTab('pro', this)">Pro Strategies</div>
+</div>
+
+<!-- HOME -->
+<div id="home" class="section show">
+  <div class="card">
+    <h2>🔥 Welcome to Steal a Brainrot Guide</h2>
+    <p>Use this site to improve your gameplay and become a pro.</p>
+
+    <p>👉 Check the <b>Tips</b> tab to learn how to steal better</p>
+    <p>👉 Check the <b>Pro Strategies</b> tab to dominate matches</p>
+
+    <a class="btn" href="https://www.roblox.com" target="_blank">Play Roblox</a>
+  </div>
+</div>
+
+<!-- TIPS -->
+<div id="tips" class="section">
+  <div class="card">
+    <h2>⚡ Tips to Get Better</h2>
+    <ul>
+      <li>👀 Watch fights before joining</li>
+      <li>💀 Only steal when players are distracted</li>
+      <li>🎯 Avoid chasing — wait for openings</li>
+      <li>🧠 Learn map escape routes</li>
+      <li>⚡ Stay unpredictable so you can’t be tracked</li>
+      <li>🔥 Deposit items quickly after stealing</li>
+    </ul>
+  </div>
+</div>
+
+<!-- PRO -->
+<div id="pro" class="section">
+  <div class="card">
+    <h2>🏆 Pro Strategies</h2>
+    <ul>
+      <li>💀 Third-party fights instead of starting them</li>
+      <li>👀 Track high-value players silently</li>
+      <li>🎯 Fake retreats to bait enemies</li>
+      <li>⚡ Zig-zag movement to avoid hits</li>
+      <li>🧠 Learn spawn points and camp smart zones</li>
+      <li>🔥 Steal right after fights end (best timing)</li>
+      <li>🚀 Rotate constantly so players lose you</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SCRIPT -->
+<script>
+function openTab(tabId, element) {
+
+  let sections = document.querySelectorAll(".section");
+  let tabs = document.querySelectorAll(".tab");
+
+  sections.forEach(sec => sec.classList.remove("show"));
+  tabs.forEach(t => t.classList.remove("active"));
+
+  document.getElementById(tabId).classList.add("show");
+  element.classList.add("active");
+}
+</script>
+
+</body>
+</html>
